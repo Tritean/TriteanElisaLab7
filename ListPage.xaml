@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage Title="Shopping List" x:Class="TriteanElisaLab7.ListPage" x:DataType="models:ShopList" xmlns="http://schemas.microsoft.com/dotnet/2021/maui" xmlns:models="clr-namespace:TriteanElisaLab7.Models" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+    <VerticalStackLayout Margin="20" Spacing="10">
+        <Editor HeightRequest="100" MaxLength="250" Placeholder="Enter the description of the shopping list" Text="{Binding Description}"/>
+
+        <Entry Keyboard="Numeric" Placeholder="Enter budget (lei)" Text="{Binding Budget}"/>
+
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+            <Button Clicked="OnSaveButtonClicked" Text="Save"/>
+            <Button Clicked="OnDeleteButtonClicked" Grid.Column="1" Text="Delete"/>
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
